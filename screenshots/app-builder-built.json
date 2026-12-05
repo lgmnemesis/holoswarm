@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Holoswarm",
+      "hasCanvas": false,
+      "bodyTextLen": 1919,
+      "bodyTextHash": "a7f12593a0b31c7cdbd28e63d193f57134baea47df5d80c3754f8a0602038c1e",
+      "bodyTextPrefix": "Holoswarm Principles How it works Protocol Join waitlist PEER TO",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Holoswarm",
+      "hasCanvas": false,
+      "bodyTextLen": 1886,
+      "bodyTextHash": "959c1184422fc6e4b6959259942a1666e1bf4211ef79a6aac6e0444afed6fdc9",
+      "bodyTextPrefix": "Holoswarm Join waitlist PEER TO PEER AGENT ECONOMY Agents that c",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
